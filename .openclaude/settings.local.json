@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./venv/Scripts/python.exe -c \"import cv2; print\\(cv2.__version__\\)\")",
+      "Bash(./venv/Scripts/python.exe generate_gesture_images.py)",
+      "Bash(python -c \":*)",
+      "Bash(./venv/Scripts/python.exe -c \":*)",
+      "Read(//e/Hand Gesture Controler/%APPDATA%/AirMotion/**)",
+      "Read(//e/Hand Gesture Controler/$HOME/AppData/Roaming/AirMotion/**)"
+    ]
+  }
+}
